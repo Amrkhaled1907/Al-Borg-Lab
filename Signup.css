@@ -1,0 +1,395 @@
+.home-page-login {
+  min-height: 100vh;
+  overflow-x: hidden;
+  width: 100vw;
+  position: relative;
+  background-color: #000; /* أضف هذا السطر للتأكد من أن الخلفية سوداء */
+  min-height: 100vh;
+  overflow-x: hidden;
+  width: 100vw;
+  position: relative;
+}
+
+/* ✅ الهيدر */
+.header-login {
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.6); /* أسود شفاف */
+  color: white;
+  z-index: 100;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.login-logo img {
+  width: 80px; /* صغر الحجم */
+  margin: 10px 20px; /* ظبط المسافات */
+}
+
+.logo img {
+  width: 100px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+/* ✅ روابط النافبار */
+.nav-links-login {
+  display: flex;
+  gap: 20px;
+  margin: 0 auto;
+}
+
+.nav-links-login a {
+  position: relative;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.nav-links-login a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #f7c600;
+  transition: width 0.3s ease;
+}
+
+.nav-links-login a:hover {
+  color: #f7c600;
+}
+
+.nav-links-login a:hover:after {
+  width: 100%;
+}
+
+/* ✅ Dropdown container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Services text */
+.dropbtn {
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.dropbtn:hover {
+  color: #f7c600;
+}
+
+/* ✅ القايمة المخفية */
+.dropdown-content {
+  display: none;
+  position: absolute;
+     /* تحت Services مباشرة */
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.6);;
+  min-width: 180px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.9);
+  z-index: 200;
+}
+
+/* ✅ الروابط جوه القايمة */
+.dropdown-content a {
+  color: white;
+  padding: 12px 15px;
+  text-decoration: none;
+  display: block;
+  transition: background 0.5s;
+  border-radius: 15px;
+}
+
+.dropdown-content a:hover {
+  background-color: #f7c600;
+  color: black;
+  border-radius: 15px;    /* لما بقف عليها لون الخط بيتغير لاسود*/
+}
+
+/* ✅ اظهار القايمة عند الوقوف على Services */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+/* ✅ زرار login في الهيدر */
+.login-btn {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 8px 20px;
+  margin-left: 15px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.login-btn:hover {
+  box-shadow: 0 0 15px 3px #f7c600;
+  border-color: #f7c600;
+  color: #f7c600;
+}
+
+.header-buttons-login {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* مسافة بين الرقم والزرار */
+  margin-right: 25px;
+}
+
+/* ✅ الرقم */
+.header-buttons-login h2 {
+  cursor: pointer;
+  margin-right: 20px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.header-buttons-login h2:hover {
+  color: #f7c600;
+}
+
+/* ✅  خلفية الصفحة من هنا نقدر نغير الباك الي ورا الكونتينر */                  
+.login-page {
+  min-height: 100vh;     /* يملأ الشاشة كلها */
+  display: flex;         /* عشان نوسطن */
+  justify-content: center; /* أفقي */
+  align-items: center;     /* عمودي */
+  padding: 0;
+  background-color: #333; /* غيّر اللون إلى الأسود الكامل */
+  padding-top: 150px;
+    /* أو أي ارتفاع مناسب للهيدر بتاعك */
+  position: relative;
+}
+
+
+/* ✅ الكونتينر */
+.login-container {
+  background: white;
+  color: #333;
+  padding: 100px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+  width: 500px;
+  text-align: center;
+  margin-top: 120px;
+}
+
+.login-container h2 {
+  color: black;
+  margin-bottom: 50px;
+  font-size: 28px;
+  font-weight: bold;
+  font-family: DinNextMedium;
+}
+
+/* ✅ الإنبتس */
+.input-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.input-group input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  padding: 12px 10px 12px 40px; /* padding left عشان الأيقونة */
+  font-size: 16px;
+  outline: none;
+  transition: 0.1s;
+  font-family: DinNextMedium;
+}
+
+.input-group input:focus {
+  border-bottom: 2px solid #f7c600;
+}
+
+/* ✅ الأيقونات جوه الإنبت */
+.input-group .input-icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: #666;
+  font-size: 18px;
+}
+
+/* ✅ اللينكات الصغيرة */
+.extra-links {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 25px;
+  font-family: DinNextMedium;
+}
+
+.extra-links a {
+  color: black;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.extra-links a:hover {
+  text-decoration: none;
+  color: #f7c600;
+}
+
+/* ✅ زرار Login */
+/* ✅ تنسيقات جديدة للأزرار */
+.login-buttons {
+  display: flex;
+  flex-direction: column; /* لترتيب العناصر فوق بعضها */
+  align-items: center; /* لتوسيط العناصر أفقياً */
+  gap: 15px; /* مسافة بين العناصر */
+}
+
+/* ✅ تعديل تنسيقات زر Login */
+.login-container .login-btn {
+  /* ... باقي التنسيقات ... */
+  width: 100%; /* اجعل العرض 100% ليملأ الحاوية */
+  max-width: 300px; /* يمكن التحكم بعرضه من هنا */
+}
+
+/* ✅ تعديل تنسيقات زر فيسبوك */
+.facebook-btn {
+  /* ... باقي التنسيقات ... */
+  width: 100%; /* اجعل العرض 100% ليملأ الحاوية */
+  max-width: 300px; /* نفس العرض لزر Login */
+}
+
+/* ✅ تعديل الفاصل ليكون في المنتصف */
+.or-divider {
+  width: 100%;
+  text-align: center;
+  margin: 10px 0; /* تقليل المسافة بينه وبين الأزرار */
+  position: relative;
+}
+
+.or-divider::before,
+.or-divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background: #ccc;
+}
+
+.or-divider::before {
+  left: 0;
+}
+
+.or-divider::after {
+  right: 0;
+}
+
+.facebook-btn:hover {
+  background: #145dbf;
+}
+
+
+.footer-banner {
+  background-color: black;
+  padding: 70px;
+  text-align: center;
+  
+}
+.footer-banner h2 {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 15px;
+  
+  
+}
+
+.footer-banner h2:hover{
+color:#f7c600;
+cursor: pointer;
+
+
+}
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  position: relative;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #f7c600;
+  transition: width 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #f7c600;
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+/* الرقم تحت اللينكات */
+.footer-banner h2 {
+  color: #fff;
+  font-size: 2rem;
+  margin: 10px 0 25px; /* تحت اللينكات وفوق السوشيال */
+}
+
+.footer-banner h2:hover {
+  color: #f7c600;
+  cursor: pointer;
+}
+
+/* الأيقونات تحت الرقم */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.social-icons a {
+  font-size: 1.8rem;
+  color: #fff;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #007bff;
+  transform: scale(1.2);
+}
+
+.social-icons-insta a:hover {
+  color: #E4405F;
+  transform: scale(1.2);
+}
